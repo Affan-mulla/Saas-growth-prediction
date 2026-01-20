@@ -37,7 +37,7 @@ model_mrr = load_or_dummy("model_mrr.pkl", kind="mrr")
 # -----------------------------------------------------------------------------
 # Inputs
 # -----------------------------------------------------------------------------
-st.title("SaaS Growth Simulator (Academic Prototype)")
+st.title("SaaS Growth Prediction")
 st.markdown("""
 - Models: A (total users) → B (paid users) → C (MRR)
 - Multi-month roll-forward, no retraining.
